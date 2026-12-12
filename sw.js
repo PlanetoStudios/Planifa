@@ -1,4 +1,4 @@
-const CACHE_NAME = 'planifa-1-v20';
+const CACHE_NAME = 'planifa-1-v21';
 
 const FILES_TO_CACHE = [
   './',
